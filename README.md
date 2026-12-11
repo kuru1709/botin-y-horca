@@ -1,8 +1,8 @@
 # Botín y Horca
 
-Prototipo de juego de piratas en red, para Windows: roba el almacén del puerto, huye de la Marina y vende el botín en la cala. O ponte de parte de la Marina y captura a los ladrones.
+Prototipo de juego de piratas en red, para Windows: roba el almacén, la casa del gobernador o el barco mercante, huye de la Marina y vende el botín en la cala. O ponte de parte de la Marina y captura a los ladrones.
 
-**[Descargar el juego](https://github.com/kuru1709/botin-y-horca/releases/latest/download/BotinYHorca.zip)** (46 MB)
+**[Descargar el juego](https://github.com/kuru1709/botin-y-horca/releases/latest/download/BotinYHorca.zip)** (48 MB)
 
 ```
 1. Descomprime todo el zip en una carpeta con ruta corta, por ejemplo C:\Juegos.
@@ -31,7 +31,27 @@ EL ROBO
   5. Si vendes mucho de golpe, el contrabandista paga menos. El precio se
      recupera con el tiempo.
   6. Con el oro, en el mismo muelle: 1 casco, 2 velas, 3 canones,
-     4 borrar tu recompensa. Si se hunde el barco, pierde una mejora.
+     4 borrar tu recompensa, 5 bergantin (700), 6 mosquete (150).
+     Si se hunde el barco, pierde una mejora.
+
+MAS BOTIN
+  La casa del gobernador tiene su propio muelle, al otro lado de la isla. Hay
+  dos cofres sueltos y, en el despacho, una caja fuerte con tres cerrojos:
+  manten E, 9 segundos cada uno, o la mitad si lo haceis entre dos. Cada
+  cerrojo suelta un cofre, y el ultimo es el tesoro, que vale 700.
+  El mercante cruza el mar cada pocos minutos con seis cofres. Puedes
+  abordarlo en marcha y pelear con su tripulacion, o canonearlo hasta que se
+  rinda. Si lo atacas, acude la Marina. Si lo hundes, los cofres flotan.
+
+LAS ARMAS
+  Todos llevais pistola. Manten clic derecho para apuntar y clic para
+  disparar. Un solo tiro, y a recargar: 5 segundos la pistola y 8 el mosquete.
+  El mosquete llega mas lejos y hace el doble de dano, pero se pierde si te
+  capturan. Los disparos se oyen: a menos de 45 metros alertan a los guardias.
+
+EL BERGANTIN
+  Es mas grande, lleva mas canones y aguanta mas golpes que la balandra con
+  la que empezais, pero le cuesta mas virar.
 
 LA RECOMPENSA
   Robar con la alarma sonando, tumbar guardias, pelear con la Marina o
@@ -43,16 +63,18 @@ LA RECOMPENSA
 SI JUEGAS CON LA MARINA
   Empiezas en el barco azul, amarrado en el otro muelle del puerto.
   - Solo puedes arrestar a quien tiene recompensa, lleva un cofre o esta
-    dentro del almacen. Tres sablazos y cobrais lo que ofrecian por esa persona.
+    en el almacen o en la casa del gobernador. Con tres sablazos cae, y cobrais
+    lo que ofrecian por esa persona.
   - Los cofres robados se devuelven en el almacen o en tu barco, y se cobra.
   - Coge el timon para perseguir barcos: los artilleros disparan solos, y
     tambien puedes usar tu los canones. Si disparas a un inocente, hay multa.
     Si nadie coge el timon, el barco lo lleva el juego.
-  - Las mejoras del barco se compran en vuestro muelle: 1, 2 y 3.
+  - Las mejoras del barco se compran en vuestro muelle: 1, 2, 3, 5 y 6.
 
 MANDOS
   WASD mover   Mayus correr   Espacio saltar   E usar, coger, subir, vender
-  Clic sable o disparar el canon   G soltar el cofre   Q agarrarse
+  Clic sable o disparar   Clic derecho (mantener) apuntar
+  G soltar el cofre   Q agarrarse
   En el timon: A y D giran, W iza velas, S las arria (y despues, marcha atras)
   Reparar el casco: manten E junto a la escotilla de la cubierta
 
