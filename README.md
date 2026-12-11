@@ -2,20 +2,21 @@
 
 Prototipo de juego de piratas en red, para Windows.
 
-**[Descargar el juego](https://github.com/kuru1709/botin-y-horca/releases/latest/download/BotinYHorca.zip)** (44 MB)
+**[Descargar el juego](https://github.com/kuru1709/botin-y-horca/releases/latest/download/BotinYHorca.zip)** (45 MB)
 
 ```
 1. Descomprime todo el zip en una carpeta con ruta corta, por ejemplo C:\Juegos.
    No lo abras desde dentro del zip.
 2. Abre BotinYHorca.exe. Windows avisara de que no conoce el programa:
    "Mas informacion" y "Ejecutar de todas formas".
-3. Uno pulsa "Crear partida" y le pasa su IP al otro, que la escribe y pulsa "Unirse".
+3. Uno pulsa "Crear partida". Arriba a la izquierda le sale un codigo:
+   con la tecla C lo copia para pasarselo a los demas.
+4. Los demas escriben el codigo en el menu y pulsan "Unirse".
 
-En la misma casa o wifi: vale la IP que sale arriba a la izquierda al crear la partida.
-Si cada uno esta en su casa, esa IP no sirve. Hace falta una de estas dos cosas:
-  - que los dos instaleis una red privada virtual (Tailscale, por ejemplo) y useis la IP que os da, o
-  - que quien crea la partida abra en su router el puerto 7979 UDP y pase su IP publica.
-Quien crea la partida tiene que aceptar el aviso del cortafuegos de Windows.
+Da igual que cada uno este en su casa. Hace falta internet, y que todos
+tengan esta misma version del juego.
+Sin internet se puede jugar en la misma wifi: en lugar del codigo se escribe
+la IP que le sale a quien crea la partida.
 
 Comandos: pulsa Intro durante la partida, escribe y vuelve a pulsar Intro.
   /tormenta   empieza una tormenta (tarda 45 segundos en llegar a lo peor)
