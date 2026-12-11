@@ -2,7 +2,6 @@
 
 Prototipo de juego de piratas en red, para Windows: roba, desentierra tesoros, toma una isla como guarida y huye antes de que la Marina cierre el mar. O ponte de parte de la Marina y captura a los ladrones. Partidas de 25 minutos.
 
-
 ```
 BOTIN Y HORCA (prototipo, Windows)
 
@@ -19,7 +18,14 @@ TU PIRATA
   gordo), estatura, silueta, cara, piel, ojos, cejas, pelo, barba, sombrero,
   ropa y colores, parche, garfio, pata de palo... Los demas te ven asi.
 
+  "Tu barco" abre el de tu barco: color del casco y de la franja, dibujo de
+  la vela, bandera y su color, y mascaron de proa. Lo lleva tu tripulacion
+  si eres el primero en subir a bordo.
+
 Antes de entrar, cada uno escribe su nombre y elige bando: pirata o Marina.
+  Los piratas pueden elegir barco con el boton "Barco" del menu (del 1 al 6);
+  si va lleno, entras en el siguiente con sitio. Cada partida los barcos
+  salen repartidos alrededor del mapa.
 En la Marina cabe una persona por cada dos piratas, y siempre al menos una.
 
 Da igual que cada uno este en su casa. Hace falta internet, y que todos
@@ -34,7 +40,10 @@ LA PARTIDA DURA 25 MINUTOS
     caja del gobernador.
   - El cerco (los ultimos 7 min): la Marina persigue a todo el que lleve botin.
     El contrabandista paga la mitad mas. Tambien puedes huir con la carga por
-    una de las tres salidas: cobras todo y 200 de premio, una vez.
+    una de las tres salidas (el corro de boyas rojas): mete el barco junto a
+    la boya grande del centro. Cuentan los cofres de a bordo, tambien los que
+    llevais en brazos: cobras todo y 200 de premio, una vez.
+    Antes del cerco las boyas no hacen nada.
   Al acabar salen las cuentas y a los 35 segundos empieza otra.
 
 OTROS PIRATAS
@@ -89,6 +98,25 @@ LAS ARMAS
   El mosquete llega mas lejos y hace el doble de dano, pero se pierde si te
   capturan. Los disparos se oyen: a menos de 45 metros alertan a los guardias.
 
+LA BODEGA
+  Bajo la cubierta, por la escalera del centro. Lo que guardes alli no se cae
+  al mar con los golpes ni los canonazos.
+  Los canonazos abren vias de agua: el barco se va llenando y acaba hundido.
+  Baja, busca el chorro y manten E al lado para taparla. Con todo tapado,
+  manten E en la bodega para achicar el agua.
+
+EL SABLE
+  Tres clics seguidos hacen una serie: dos tajos rapidos y un mandoble que
+  rompe la guardia. Manten R para cubrirte (andas mas despacio): para los
+  golpes que vienen de frente, y si la subes justo antes del golpe, desvias
+  el sable y el otro cae al suelo.
+
+BANDERA FALSA
+  Al timon, B iza la bandera de mercante: la Marina y el fuerte no os
+  persiguen. Os descubren si disparais los canones o si el barco de la Marina
+  se os arrima unos segundos. Descubiertos, no podeis volver a izarla en un
+  minuto. B otra vez iza la negra.
+
 EL BERGANTIN
   Es mas grande, lleva mas canones y aguanta mas golpes que la balandra con
   la que empezais, pero le cuesta mas virar.
@@ -113,14 +141,31 @@ SI JUEGAS CON LA MARINA
 
 MANDOS
   WASD mover   Mayus correr   Espacio saltar   E usar, coger, subir, vender
-  Clic sable o disparar   Clic derecho (mantener) apuntar
+  Clic sable (tres seguidos)   R (mantener) guardia   Clic derecho apuntar
   G soltar el cofre   Q agarrarse   F cavar (mantener)
   M carta   Tab tripulaciones y flotas   H ver las teclas   N sonido
   Esc pausa: volumen, sensibilidad del raton y salir
   En el timon: A y D giran, W iza velas, S las arria (y despues, marcha atras)
-  Reparar el casco: manten E junto a la escotilla de la cubierta
+  y B bandera falsa
+  En la bodega: manten E junto a una via de agua para taparla, o para achicar
 
 Comandos: pulsa Intro durante la partida, escribe y vuelve a pulsar Intro.
   /tormenta   empieza una tormenta (tarda 45 segundos en llegar a lo peor)
   /calma      la hace amainar
+  /tp         ir junto a un companero de tu barco o de tu flota (en la Marina,
+              otro marino). Con varios: /tp nombre. Con un cofre en brazos, no.
+  /barco      dice cuanta gente lleva cada barco pirata. /barco 3 te pasa al
+              barco 3 si tiene sitio (no con un cofre en brazos).
+
+EN ALTA MAR (lejos del puerto y de las islas) pueden pasar cosas:
+  - Restos de un naufragio: cofres flotando a proa. Id a por ellos.
+  - Una botella con un mapa del tesoro (M para verlo).
+  - Una racha de viento que os empuja.
+  - Un golpe de mar, o algo enorme bajo el casco: vias de agua en la bodega.
+
+LOS BARCOS DEL JUEGO
+  Cada marinero va a un canon libre: si ya hay alguien (tu o otro), busca otro.
+  Si caen todos, el timonel suelta la rueda y pelea. Eligen presa por el
+  botin que lleva y lo tocada que esta, alternan las bandas al disparar,
+  apuntan mejor de cerca y huyen si les quedan pocos o tienen muchas vias.
 ```
