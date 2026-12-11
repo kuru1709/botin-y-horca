@@ -1,8 +1,8 @@
 # Botín y Horca
 
-Prototipo de juego de piratas en red, para Windows: roba el almacén, la casa del gobernador o el barco mercante, huye de la Marina y vende el botín en la cala. O ponte de parte de la Marina y captura a los ladrones.
+Prototipo de juego de piratas en red, para Windows: roba, desentierra tesoros, toma una isla como guarida y huye antes de que la Marina cierre el mar. O ponte de parte de la Marina y captura a los ladrones. Partidas de 25 minutos.
 
-**[Descargar el juego](https://github.com/kuru1709/botin-y-horca/releases/latest/download/BotinYHorca.zip)** (48 MB)
+**[Descargar el juego](https://github.com/kuru1709/botin-y-horca/releases/latest/download/BotinYHorca.zip)** (49 MB)
 
 ```
 1. Descomprime todo el zip en una carpeta con ruta corta, por ejemplo C:\Juegos.
@@ -20,6 +20,34 @@ Da igual que cada uno este en su casa. Hace falta internet, y que todos
 tengan esta misma version del juego.
 Sin internet se puede jugar en la misma wifi: en lugar del codigo se escribe
 la IP que le sale a quien crea la partida.
+
+LA PARTIDA DURA 25 MINUTOS
+  Gana la tripulacion que mas oro haya ganado, aunque se lo haya gastado.
+  - Calma (5 min): explora, busca mapas, toma una guarida.
+  - Golpes: en el minuto 8 zarpa el mercante y en el 12 se puede forzar la
+    caja del gobernador.
+  - El cerco (los ultimos 7 min): la Marina persigue a todo el que lleve botin.
+    El contrabandista paga la mitad mas. Tambien puedes huir con la carga por
+    una de las tres salidas: cobras todo y 200 de premio, una vez.
+  Al acabar salen las cuentas y a los 35 segundos empieza otra.
+
+TESOROS Y GUARIDAS
+  Hay seis tesoros enterrados y sus mapas estan tirados por otras islas. Con el
+  mapa, la X sale en tu carta (M) y en el suelo. Manten F encima para cavar.
+  Tambien puedes enterrar tu un cofre: con el en brazos, manten F.
+  Cuatro islas tienen un mastil junto al muelle: manten E para izar tu bandera.
+  Esa guarida repara el barco en su muelle, tiene taller para comprar mejoras y
+  lo que dejes junto a la bandera se cobra al acabar, al 70 %.
+  Otra tripulacion puede arriar tu bandera y llevarselo.
+
+FLOTAS
+  Manten Tab y pulsa el numero de otro barco para proponerle ir juntos. Si el
+  otro hace lo mismo, no os podeis herir y de cada venta el otro barco gana un
+  15 % mas. Con Tab y R se rompe.
+
+TEMPORADA
+  Cada partida da fama y sube tu nivel de la temporada, que dura tres meses.
+  Al subir se abren colores de panuelo y de velas. Solo cambian el aspecto.
 
 EL ROBO
   1. Navega hasta el puerto y arrima el barco al muelle (E para bajar).
@@ -39,7 +67,7 @@ MAS BOTIN
   dos cofres sueltos y, en el despacho, una caja fuerte con tres cerrojos:
   manten E, 9 segundos cada uno, o la mitad si lo haceis entre dos. Cada
   cerrojo suelta un cofre, y el ultimo es el tesoro, que vale 700.
-  El mercante cruza el mar cada pocos minutos con seis cofres. Puedes
+  El mercante cruza el mar desde el minuto 8 con seis cofres. Puedes
   abordarlo en marcha y pelear con su tripulacion, o canonearlo hasta que se
   rinda. Si lo atacas, acude la Marina. Si lo hundes, los cofres flotan.
 
@@ -74,7 +102,9 @@ SI JUEGAS CON LA MARINA
 MANDOS
   WASD mover   Mayus correr   Espacio saltar   E usar, coger, subir, vender
   Clic sable o disparar   Clic derecho (mantener) apuntar
-  G soltar el cofre   Q agarrarse
+  G soltar el cofre   Q agarrarse   F cavar (mantener)
+  M carta   Tab tripulaciones y flotas   H ver las teclas   N sonido
+  Esc pausa: volumen, sensibilidad del raton y salir
   En el timon: A y D giran, W iza velas, S las arria (y despues, marcha atras)
   Reparar el casco: manten E junto a la escotilla de la cubierta
 
