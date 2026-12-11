@@ -2,9 +2,10 @@
 
 Prototipo de juego de piratas en red, para Windows: roba, desentierra tesoros, toma una isla como guarida y huye antes de que la Marina cierre el mar. O ponte de parte de la Marina y captura a los ladrones. Partidas de 25 minutos.
 
-**[Descargar el juego](https://github.com/kuru1709/botin-y-horca/releases/latest/download/BotinYHorca.zip)** (49 MB)
 
 ```
+BOTIN Y HORCA (prototipo, Windows)
+
 1. Descomprime todo el zip en una carpeta con ruta corta, por ejemplo C:\Juegos.
    No lo abras desde dentro del zip.
 2. Abre BotinYHorca.exe. Windows avisara de que no conoce el programa:
@@ -12,6 +13,11 @@ Prototipo de juego de piratas en red, para Windows: roba, desentierra tesoros, t
 3. Uno pulsa "Crear partida". Arriba a la izquierda le sale un codigo:
    con la tecla C lo copia para pasarselo a los demas.
 4. Los demas escriben el codigo en el menu y pulsan "Unirse".
+
+TU PIRATA
+  En el menu, "Tu pirata" abre el editor: complexion (de muy flaco a muy
+  gordo), estatura, silueta, cara, piel, ojos, cejas, pelo, barba, sombrero,
+  ropa y colores, parche, garfio, pata de palo... Los demas te ven asi.
 
 Antes de entrar, cada uno escribe su nombre y elige bando: pirata o Marina.
 En la Marina cabe una persona por cada dos piratas, y siempre al menos una.
@@ -30,6 +36,12 @@ LA PARTIDA DURA 25 MINUTOS
     El contrabandista paga la mitad mas. Tambien puedes huir con la carga por
     una de las tres salidas: cobras todo y 200 de premio, una vez.
   Al acabar salen las cuentas y a los 35 segundos empieza otra.
+
+OTROS PIRATAS
+  Los barcos sin jugadores navegan solos con su tripulacion: cazan al
+  mercante y a veces a ti. Hundir uno da 120 de oro. Si les rompes medio
+  casco o tumbas a toda su gente, se rinden: coge su timon y es tuyo, con su
+  botin (150). Lo mismo con la Marina si no la lleva nadie (250).
 
 TESOROS Y GUARIDAS
   Hay seis tesoros enterrados y sus mapas estan tirados por otras islas. Con el
