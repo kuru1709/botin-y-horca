@@ -83,7 +83,15 @@ EL ROBO
      4 borrar tu recompensa, 5 bergantin (700), 6 mosquete (150).
      Si se hunde el barco, pierde una mejora.
 
-MAS BOTIN
+MAS TIENDA Y ASTILLERO
+  En la cala del Contrabandista, en el taller de tu guarida o en el arsenal
+  (Marina) se abre la tienda. Teclas: 1 casco, 2 velas, 3 canones, 4 soborno,
+  5 bergantin, 6 mosquete, 7 balandra. En el astillero eliges barco: la
+  balandra gira y arranca antes; el bergantin aguanta mas, lleva seis canones
+  y mas bodega. Comprar el bergantin cuesta 700; volver a un barco que ya
+  teneis cuesta 25.
+
+BOTIN
   La casa del gobernador tiene su propio muelle, al otro lado de la isla. Hay
   dos cofres sueltos y, en el despacho, una caja fuerte con tres cerrojos:
   manten E, 9 segundos cada uno, o la mitad si lo haceis entre dos. Cada
