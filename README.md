@@ -2,8 +2,7 @@
 
 Prototipo de juego de piratas en red, para Windows: roba, desentierra tesoros, toma una isla como guarida y huye antes de que la Marina cierre el mar. O ponte de parte de la Marina y captura a los ladrones. Partidas de 25 minutos.
 
-```
-BOTIN Y HORCA (prototipo, Windows)
+```nBOTIN Y HORCA (prototipo, Windows)
 
 1. Descomprime todo el zip en una carpeta con ruta corta, por ejemplo C:\Juegos.
    No lo abras desde dentro del zip.
@@ -108,6 +107,27 @@ FLOTAS
 TEMPORADA
   Cada partida da fama y sube tu nivel de la temporada, que dura tres meses.
   Al subir se abren colores de panuelo y de velas. Solo cambian el aspecto.
+
+GOLPES POR NIVELES
+  Cada golpe tiene un nivel, que sale en la carta (M) junto a su cofre:
+  - Nivel I (Ratero): el almacen del muelle y tres cabanas de pescadores, en
+    el Atolon del Coral, el Naufragio y los Colmillos. La cabana tiene la
+    puerta floja (defensa 2): manten E delante y sueltan 2 cofres pequenos.
+  - Nivel II (Bandido): el salon del gobernador, el mercante y la ADUANA, la
+    casa grande junto al muelle de llegada. Su puerta aguanta 8: ganzuas o un
+    barril de polvora (G). Al reventarla suelta 3 cofres medianos y suena la
+    campana del puerto. Si un guardia te ve forzandola, te persigue.
+  - Nivel III (Leyenda): la caja del gobernador.
+  Los niveles se abren de abajo arriba. Para coger botin de nivel II hay que
+  haber cogido antes algo de un golpe de nivel I, y para el III, de un II. Vale
+  lo hecho por cualquiera de la tripulacion en la partida, y tu juego recuerda
+  tu mejor golpe de la temporada. Lo bloqueado sale oscuro en la carta.
+  PLANOS: el perista de la cala los vende (7, 8 y 9: nivel I, II y III) y
+  tambien salen en arcones y tesoros. Con el plano de un nivel:
+  - la carta (M) muestra los cofres de esos golpes y a los guardias;
+  - las puertas de ese nivel se fuerzan el doble de rapido;
+  - la aduana no hace sonar la campana al reventarla;
+  - en la caja del gobernador, la alarma salta un cerrojo mas tarde.
 
 EL ROBO
   1. Navega hasta el puerto y arrima el barco al muelle (E para bajar).
@@ -245,7 +265,7 @@ MANDOS
   Clic golpear o disparar   R guardia   Marina: Z catalejo, V bengala
   Clic derecho apuntar (con sable: guardia)
   G soltar el cofre (o polvora en una puerta)   Q agarrarse   F cavar (mantener)
-  E mantenida: izar, forzar puertas   1-6: comprar al perista o en tu puerta
+  E mantenida: izar, forzar puertas   1-9: comprar al perista (1-4 en tu puerta)
   M carta   Tab tripulaciones y flotas   H ver las teclas   N sonido
   Esc pausa: volumen, sensibilidad del raton y salir
   En el timon: A y D giran, W iza velas, S las arria (y despues, marcha atras)
@@ -308,4 +328,4 @@ TREPAR (en el bergantin)
   cofa: W sigue, S vuelve, Espacio salta al agua. Desde la cofa se ve lejos;
   anda hacia el borde de una banda para bajar. En la proa hay unos peldanos
   para subir al baupres y andar por el hasta la punta.
-```
+```n
