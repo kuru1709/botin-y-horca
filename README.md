@@ -101,8 +101,12 @@ BOTIN
   rinda. Si lo atacas, acude la Marina. Si lo hundes, los cofres flotan.
 
 LAS ARMAS
-  Todos llevais pistola. Manten clic derecho para apuntar y clic para
-  disparar. Un solo tiro, y a recargar: 5 segundos la pistola y 8 el mosquete.
+  Abajo en el centro esta la barra de armas: 1 sable, 2 pistola, 3 mosquete
+  (si lo has comprado). X cambia entre el sable y el arma de fuego. El arma
+  elegida se ve en la mano, tambien en primera persona.
+  Con la pistola o el mosquete, manten clic derecho para apuntar y clic para
+  disparar. Con el sable, clic golpea y clic derecho es la guardia. Si llevas
+  el arma de fuego y das clic sin apuntar, sacas el sable y golpeas. Un solo tiro, y a recargar: 5 segundos la pistola y 8 el mosquete.
   El mosquete llega mas lejos y hace el doble de dano, pero se pierde si te
   capturan. Los disparos se oyen: a menos de 45 metros alertan a los guardias.
 
@@ -149,7 +153,8 @@ SI JUEGAS CON LA MARINA
 
 MANDOS
   WASD mover   Mayus correr   Espacio saltar   E usar, coger, subir, vender
-  Clic sable (tres seguidos)   R (mantener) guardia   Clic derecho apuntar
+  1 2 3 elegir arma   X cambiar   Clic sable o disparar   R guardia
+  Clic derecho apuntar (con sable: guardia)
   G soltar el cofre   Q agarrarse   F cavar (mantener)
   M carta   Tab tripulaciones y flotas   H ver las teclas   N sonido
   Esc pausa: volumen, sensibilidad del raton y salir
