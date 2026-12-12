@@ -56,10 +56,49 @@ TESOROS Y GUARIDAS
   Hay seis tesoros enterrados y sus mapas estan tirados por otras islas. Con el
   mapa, la X sale en tu carta (M) y en el suelo. Manten F encima para cavar.
   Tambien puedes enterrar tu un cofre: con el en brazos, manten F.
-  Cuatro islas tienen un mastil junto al muelle: manten E para izar tu bandera.
+  Cinco islas tienen un mastil junto al muelle y una casa al lado: son las
+  guaridas. Manten E en el mastil para izar tu bandera (una por tripulacion).
   Esa guarida repara el barco en su muelle, tiene taller para comprar mejoras y
-  lo que dejes junto a la bandera se cobra al acabar, al 70 %.
-  Otra tripulacion puede arriar tu bandera y llevarselo.
+  lo que dejes junto a la bandera se cobra al acabar.
+
+GUARIDAS POR NIVELES
+  Cada guarida tiene un nivel, que sale en la carta (M) junto a su bandera:
+  - Nivel I: El Palmar y El Manglar. Una choza. Cobra el 70 % de hasta 4
+    cofres guardados.
+  - Nivel II: La Selva y Las Ruinas. Casa de piedra. Cobra el 80 % de hasta 7
+    cofres, y el contrabandista os paga un 10 % mas por cada venta.
+  - Nivel III: El Volcan, en el centro del mapa. Un fortin. Cobra el 90 % de
+    hasta 12 cofres, y el contrabandista paga un 20 % mas.
+  Para izar la bandera hace falta una CARTA DE TIERRA de ese nivel, y se gasta
+  al izar. Se compran al perista de la Cala del Contrabandista (el puesto del
+  toldo morado, frente al armero): 1, 2 y 3. Tambien salen en arcones y en
+  algunos tesoros enterrados.
+  La carta de nivel II solo os la vende si alguien de la tripulacion ha tenido
+  una guarida de nivel I (en esta partida o en lo que va de temporada); la de
+  nivel III, si ha tenido una de nivel II. Tu juego recuerda la mejor guarida que
+  has tenido en la temporada.
+
+LA CASA Y SU PUERTA
+  Lo guardado junto a la bandera de otra tripulacion no se puede coger, ni se
+  puede arriar su bandera, hasta forzar la puerta de su casa.
+  - Defensa: la choza empieza con 2, la casa de piedra con 4 y el fortin con 6.
+    Encima de la puerta se ve cuanta le queda.
+  - Cerrojos: delante de vuestra puerta, pulsa 1, 2 o 3 para poner uno
+    poco comun (+1), epico (+3, desde la casa de piedra) o legendario (+5, solo
+    en el fortin). Caben 2, 4 o 6 segun la casa. Se ven en la puerta, con el
+    color de su calidad.
+  - Perro: 4 en la puerta. Ladra y os avisa en cuanto alguien empieza a forzarla.
+  - Forzar: delante de una puerta ajena, manten E. Cada intento gasta tu mejor
+    ganzua: poco comun -1, epica -3, legendaria -5 (2,5 s cada una). Sin
+    ganzuas se fuerza a mano: -1 cada 6 segundos.
+  - Polvora: G delante de la puerta pone un barril. A los 3 segundos estalla:
+    quita 8, tumba a quien este pegado a la puerta y se oye en toda la isla.
+  - Cuando la defensa llega a cero, la puerta se abre 2 minutos: lo guardado y
+    la bandera quedan a tiro. Despues se vuelve a cerrar entera (los cerrojos no
+    se rompen). Si nadie la fuerza durante 30 s, se recupera poco a poco.
+  - El perista vende ganzuas (4), ganzuas epicas (5) y barriles (6). Las
+    legendarias solo salen de los arcones.
+  - Al conquistar una guarida, la casa empieza sin cerrojos ni perro.
 
 FLOTAS
   Manten Tab y pulsa el numero de otro barco para proponerle ir juntos. Si el
@@ -205,7 +244,8 @@ MANDOS
   1 2 3 elegir arma (o comprar en el armero)   X cambiar   T ancla   L llamar al barco (guarida)
   Clic golpear o disparar   R guardia   Marina: Z catalejo, V bengala
   Clic derecho apuntar (con sable: guardia)
-  G soltar el cofre   Q agarrarse   F cavar (mantener)
+  G soltar el cofre (o polvora en una puerta)   Q agarrarse   F cavar (mantener)
+  E mantenida: izar, forzar puertas   1-6: comprar al perista o en tu puerta
   M carta   Tab tripulaciones y flotas   H ver las teclas   N sonido
   Esc pausa: volumen, sensibilidad del raton y salir
   En el timon: A y D giran, W iza velas, S las arria (y despues, marcha atras)
