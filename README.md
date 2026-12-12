@@ -2,7 +2,8 @@
 
 Prototipo de juego de piratas en red, para Windows: roba, desentierra tesoros, toma una isla como guarida y huye antes de que la Marina cierre el mar. O ponte de parte de la Marina y captura a los ladrones. Partidas de 25 minutos.
 
-```nBOTIN Y HORCA (prototipo, Windows)
+```
+BOTIN Y HORCA (prototipo, Windows)
 
 1. Descomprime todo el zip en una carpeta con ruta corta, por ejemplo C:\Juegos.
    No lo abras desde dentro del zip.
@@ -10,6 +11,7 @@ Prototipo de juego de piratas en red, para Windows: roba, desentierra tesoros, t
    "Mas informacion" y "Ejecutar de todas formas".
 3. Uno pulsa "Crear partida". Arriba a la izquierda le sale un codigo:
    con la tecla C lo copia para pasarselo a los demas.
+   Antes de crearla puede elegir el mapa con el boton "Crear en:".
 4. Los demas escriben el codigo en el menu y pulsan "Unirse".
 
 TU PIRATA
@@ -107,6 +109,23 @@ FLOTAS
 TEMPORADA
   Cada partida da fama y sube tu nivel de la temporada, que dura tres meses.
   Al subir se abren colores de panuelo y de velas. Solo cambian el aspecto.
+
+EL MAPA DE LAS GUARIDAS
+  En el menu, el boton "Crear en:" elige el mapa de la partida que creas:
+  Puerto Real (el de siempre) o Las Guaridas. Quien se une juega en el mapa
+  de quien la ha creado.
+  Las Guaridas es un mapa mas grande, sin puerto, sin mercante y sin Marina:
+  todos sois piratas. Tiene tres distritos de seis islas, y cada isla tiene
+  su guarida:
+  - Los Bajios (nivel I), al sur, junto a la cala: chozas.
+  - La Barrera (nivel II), en medio: casas de piedra.
+  - Los Fuegos (nivel III), al norte, lo mas lejos: fortines.
+  Cada guarida empieza con el botin de sus antiguos duenos junto a la bandera:
+  2 cofres en las de nivel I, 3 en las de nivel II y 4 en las de nivel III, y
+  mejores cuanto mas nivel. Esta tras la puerta de la casa: para llevartelo,
+  iza tu bandera (con la carta de tierra de ese nivel) o fuerza la puerta.
+  Se vende en la Cala del Contrabandista, al sur. La carta (M) marca los
+  distritos. Al final, en el cerco, la cala paga mas y hay boyas para huir.
 
 GOLPES POR NIVELES
   Cada golpe tiene un nivel, que sale en la carta (M) junto a su cofre:
@@ -328,4 +347,4 @@ TREPAR (en el bergantin)
   cofa: W sigue, S vuelve, Espacio salta al agua. Desde la cofa se ve lejos;
   anda hacia el borde de una banda para bajar. En la proa hay unos peldanos
   para subir al baupres y andar por el hasta la punta.
-```n
+```
