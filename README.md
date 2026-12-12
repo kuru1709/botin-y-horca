@@ -156,6 +156,9 @@ Comandos: pulsa Intro durante la partida, escribe y vuelve a pulsar Intro.
               otro marino). Con varios: /tp nombre. Con un cofre en brazos, no.
   /barco      dice cuanta gente lleva cada barco pirata. /barco 3 te pasa al
               barco 3 si tiene sitio (no con un cofre en brazos).
+  /reparto    el capitan elige el reparto de la fama: /reparto igual, doble
+              (doble para el) o mitad (la mitad para el).
+  /motin      empieza un motin contra el capitan, o te sumas al que hay.
 
 EN ALTA MAR (lejos del puerto y de las islas) pueden pasar cosas:
   - Restos de un naufragio: cofres flotando a proa. Id a por ellos.
@@ -168,4 +171,24 @@ LOS BARCOS DEL JUEGO
   Si caen todos, el timonel suelta la rueda y pelea. Eligen presa por el
   botin que lleva y lo tocada que esta, alternan las bandas al disparar,
   apuntan mejor de cerca y huyen si les quedan pocos o tienen muchas vias.
+
+CAPITAN Y MOTIN
+  Cada barco pirata tiene capitan: el primero que subio. El capitan elige como
+  se reparte la fama al acabar (/reparto). Si se queda con mas de la cuenta,
+  la tripulacion puede amotinarse: /motin. Si en 30 segundos se suma mas de la
+  mitad de los demas, el capitan va al agua y manda quien empezo el motin.
+  Despues hay que esperar minuto y medio para otro. Con Tab ves quien manda.
+
+NIEBLA Y ARRECIFES
+  Por el mar vagan bancos de niebla. Dentro, la Marina, el fuerte y los barcos
+  del juego no os ven de lejos: buen sitio para perderlos.
+  Hay arrecifes lejos de las islas, con rocas que asoman y coral (en la carta,
+  crucecitas). Pasar por encima con velocidad raspa el casco y abre vias de
+  agua. Despacio no pasa nada.
+
+TREPAR (en el bergantin)
+  Anda hacia los obenques desde la borda, junto a un palo, y trepas hasta la
+  cofa: W sigue, S vuelve, Espacio salta al agua. Desde la cofa se ve lejos;
+  anda hacia el borde de una banda para bajar. En la proa hay unos peldanos
+  para subir al baupres y andar por el hasta la punta.
 ```
