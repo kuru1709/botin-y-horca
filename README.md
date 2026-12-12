@@ -100,15 +100,64 @@ BOTIN
   abordarlo en marcha y pelear con su tripulacion, o canonearlo hasta que se
   rinda. Si lo atacas, acude la Marina. Si lo hundes, los cofres flotan.
 
+ANCLA Y LLAMAR AL BARCO
+  El ancla se compra en la tienda o en el taller de la guarida (tecla 8, 250 de
+  oro). A bordo, cualquiera pulsa T para echarla: el barco se frena en un par
+  de segundos y se queda quieto aunque lleve las velas izadas. T otra vez la
+  leva. Ojo: un enemigo que os aborde tambien puede echarla.
+  En tierra, junto a vuestra guarida (la bandera o su muelle), pulsa L y el
+  barco aparece atracado en ese muelle, con quien vaya a bordo. Con botin a
+  bordo no viene: los cofres hay que traerlos navegando. Despues hay
+  que esperar 90 segundos para volver a llamarlo.
+  Nadando ya no se puede pasar por debajo de un barco: el casco es solido.
+
 LAS ARMAS
-  Abajo en el centro esta la barra de armas: 1 sable, 2 pistola, 3 mosquete
-  (si lo has comprado). X cambia entre el sable y el arma de fuego. El arma
-  elegida se ve en la mano, tambien en primera persona.
-  Con la pistola o el mosquete, manten clic derecho para apuntar y clic para
-  disparar. Con el sable, clic golpea y clic derecho es la guardia. Si llevas
-  el arma de fuego y das clic sin apuntar, sacas el sable y golpeas. Un solo tiro, y a recargar: 5 segundos la pistola y 8 el mosquete.
-  El mosquete llega mas lejos y hace el doble de dano, pero se pierde si te
-  capturan. Los disparos se oyen: a menos de 45 metros alertan a los guardias.
+  Abajo en el centro esta la barra de armas, con tres huecos: el 1 es para
+  el filo (sable o hacha) y el 2 y el 3, para armas de fuego. Se empieza con
+  sable y pistola; el hueco 3 empieza vacio. 1 2 3 eligen, X cambia entre el
+  filo y el arma de fuego. Clic derecho apunta y clic dispara; con el filo,
+  clic golpea y clic derecho es la guardia.
+  Cada arma tiene calidad, que se ve por el color: comun (gris), poco comun
+  (verde), rara (azul), epica (morada) y legendaria (dorada). Cuanto mejor,
+  mas alcance y menos recarga; las epicas y legendarias hacen una vida mas.
+  Las armas buenas echan chispas de su color cuando estan en el suelo.
+  - Sable: el de siempre.
+  - Hacha de abordaje: tarda un poco mas, pero rompe la guardia y su golpe
+    fuerte quita dos vidas.
+  - Pistola: 28 m, recarga 5 s.
+  - Pistola doble: dos tiros seguidos antes de recargar.
+  - Trabuco: abanico de perdigones a corta distancia. Con varios perdigones
+    tumba, y a bocajarro hace mas dano.
+  - Mosquete: 70 m, dos vidas, tumba. Se compra en la tienda.
+  Donde conseguirlas:
+  - Arcones de armas: dos en cada isla con tesoros. E los abre y suelta un
+    arma. Cuanto mas lejos del puerto, mejores (los arcones rojos con oro son
+    los ricos). Se vuelven a llenar a los 3 minutos.
+  - El armero de la cala: un puesto con toldo a rayas en la Cala del
+    Contrabandista. Vende 3 armas que cambian cada 4 minutos; acercate y
+    pulsa 1, 2 o 3. Se pagan con el oro del barco.
+  - Tesoros enterrados: casi la mitad guardan ademas un arma epica o
+    legendaria.
+  - Si te tumban o te capturan, el arma que llevas en la mano se queda en el
+    suelo (salvo el sable y la pistola de serie). Cualquiera puede cogerla con E.
+  Al coger un arma, va a su hueco; si estaba ocupado, la vieja se queda en el
+  suelo.
+  Los disparos se oyen: a menos de 45 metros alertan a los guardias.
+
+LA MARINA
+  Cuartel nuevo al norte de la plaza de Puerto Real: el edificio con la
+  bandera, la armeria al lado, el campanario y una bateria de canones.
+  - Rangos: grumete, cabo (1 captura), teniente (3) y capitan (6). Se ven en
+    el nombre y en el uniforme (galones, banda dorada, fajin y plumero).
+  - Armeria: entra bajo el porche y pulsa 1, 2 o 3. Gratis, segun el rango:
+    filo (hacha desde teniente), pistola doble (desde cabo) y mosquete o
+    trabuco (desde teniente). Mejor calidad cuanto mas rango.
+  - Campana: E en la cuerda del campanario hace sonar la alarma del puerto.
+  - Catalejo: manten Z. Acerca la vista y ves de lejos a los piratas con
+    recompensa, aunque haya algo en medio.
+  - Bengala: V lanza una bengala al barco pirata que tengas delante (hasta
+    230 m). Todos los marinos lo ven marcado con su distancia durante un
+    minuto, y una luz roja sube sobre el barco. Una cada 40 segundos.
 
 LA BODEGA
   Bajo la cubierta, por la escalera del centro. Lo que guardes alli no se cae
@@ -153,7 +202,8 @@ SI JUEGAS CON LA MARINA
 
 MANDOS
   WASD mover   Mayus correr   Espacio saltar   E usar, coger, subir, vender
-  1 2 3 elegir arma   X cambiar   Clic sable o disparar   R guardia
+  1 2 3 elegir arma (o comprar en el armero)   X cambiar   T ancla   L llamar al barco (guarida)
+  Clic golpear o disparar   R guardia   Marina: Z catalejo, V bengala
   Clic derecho apuntar (con sable: guardia)
   G soltar el cofre   Q agarrarse   F cavar (mantener)
   M carta   Tab tripulaciones y flotas   H ver las teclas   N sonido
