@@ -186,6 +186,20 @@ NIEBLA Y ARRECIFES
   crucecitas). Pasar por encima con velocidad raspa el casco y abre vias de
   agua. Despacio no pasa nada.
 
+ESCALAS DEL CASCO (en todos los barcos)
+  Desde el agua se sube por las escalas que cuelgan del casco: nada hasta una
+  y pulsa E para agarrarte; W sube y al llegar arriba pasas a cubierta. Para
+  bajar al agua, anda hacia la borda junto a una escala. La balandra tiene una
+  por banda; el bergantin, dos por banda.
+
+BOTIN
+  No todo son cofres. Hay sacos de monedas, barriles de ron, rollos de seda,
+  sacos de especias, candelabros de plata, idolos y coronas de oro, arcones,
+  tesoros y calaveras de cristal. Cada cosa tiene su rareza: comun, rara (chispas
+  azules), epica (moradas) o legendaria (doradas). Lo raro vale mucho mas y a
+  menudo pesa poco. En el mar sale casi todo comun; la caja del gobernador, el
+  mercante y los tesoros enterrados dan cosas mejores.
+
 TREPAR (en el bergantin)
   Anda hacia los obenques desde la borda, junto a un palo, y trepas hasta la
   cofa: W sigue, S vuelve, Espacio salta al agua. Desde la cofa se ve lejos;
